@@ -1,0 +1,16 @@
+﻿# Captures réseau
+*.pcap
+*.pcapng
+
+# Environnement Python
+venv/
+.venv/
+__pycache__/
+
+# Fichiers Python compilés
+*.pyc
+
+# Fichiers temporaires
+*.log
+~$*
+~WRL*.tmp
