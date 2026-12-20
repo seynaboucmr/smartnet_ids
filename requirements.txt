@@ -1,0 +1,6 @@
+pandas
+openpyxl
+scikit-learn==1.10.0
+matplotlib
+joblib
+flask

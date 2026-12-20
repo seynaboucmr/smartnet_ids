@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Détection d'attaques</title>
+    <style>
+        body { font-family: Arial, sans-serif; max-width: 520px; margin: 2rem auto; }
+        input { width: 140px; } .attaque { color: #c0392b; } .normal { color: #1e8449; }
+    </style>
+</head>
+<body>
+    <h1>Détection de trafic malveillant</h1>
+    <p>Saisir les valeurs d'une seconde de trafic.
+       <a href="/?exemple=normal">Exemple normal</a> · <a href="/?exemple=attaque">Exemple attaque</a></p>
+    <form method="post">
+        {% for c in cols %}<p>{{ c }} <input name="{{ c }}" type="number" step="any" value="{{ valeurs.get(c, '') }}" required></p>{% endfor %}
+        <button>Analyser</button>
+    </form>
+    {% if resultat %}<h2 class="{{ 'attaque' if resultat == 'ATTAQUE' else 'normal' }}">{{ resultat }}</h2>{% endif %}
+</body>
+</html>
